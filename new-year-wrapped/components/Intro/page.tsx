@@ -3,6 +3,8 @@ import { TypewriterEffectSmooth } from "@/components/ui/typewriter-effect";
 
 
 const IntroComponent = ({ onStart }: { onStart?: () => void }) => {
+
+
   const words = [
     { text: "Ready", className: "text-amber-300" },
     { text: "to", className: "text-amber-300" },
