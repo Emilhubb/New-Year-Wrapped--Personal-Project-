@@ -16,6 +16,12 @@ const FavoriteHour = () => {
       <div className="absolute font-geist w-full h-auto z-10 p-4 text-[#f1ff30] bottom-0 italic">
         <p>1 in 5 messages came between midnight and 5 am.</p>
       </div>
+       <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
+        <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">
+          <span className="text-black">2026</span>
+          <span className="text-black/70"> WRAPPED</span>
+        </div>
+      </div>
     </div>
   );
 };

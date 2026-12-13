@@ -14,9 +14,11 @@ const TotalMessages = () => {
         <p>One message every 100 seconds, all year. </p>
         <div className="absolute h-50 w-50 rounded-full -top-20 left-80 border-20 border-[#f1ff30]"></div>
       </div>
-      <div className="absolute flex z-100 top-15 left-[80%] text-[15px] rotate-90 tracking-[3px] italic">
-        <p className="text-black">2026</p>{" "}
-        <p className="text-black/85"> WRAPPED</p>
+      <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
+        <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">
+          <span className="text-black">2026</span>
+          <span className="text-black/70"> WRAPPED</span>
+        </div>
       </div>
     </div>
   );

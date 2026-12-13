@@ -1,4 +1,3 @@
-
 const ActiveDays = () => {
   return (
     <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-xl bg-[#1ED760] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
@@ -13,9 +12,11 @@ const ActiveDays = () => {
       <div className="absolute font-geist w-full h-auto p-4 text-black bottom-0 italic">
         <p>We talked on 98.3% of the year </p>
       </div>
-      <div className="absolute flex z-100 top-15 left-[80%] text-[15px] rotate-90 tracking-[3px] italic">
-        <p className="text-black">2026</p>{" "}
-        <p className="text-black/85"> WRAPPED</p>
+      <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
+        <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">
+          <span className="text-black">2026</span>
+          <span className="text-black/70"> WRAPPED</span>
+        </div>
       </div>
     </div>
   );

@@ -81,15 +81,19 @@ const MonthlyActivity = () => {
         })}
       </div>
       <div className="absolute mt-12 z-10 w-auto  h-full p-4  flex flex-col justify-center">
-        <p className="tracking-[5px] text-[clamp(100px,18vw,120px)] font-bold drop-shadow-[0_0_3px_black]">July</p>
+        <p className="tracking-[5px] text-[clamp(100px,18vw,120px)] font-bold drop-shadow-[0_0_3px_black]">
+          July
+        </p>
         <p>41,889 messages</p>
       </div>
       <div className="absolute font-geist w-full h-auto p-6 text-black bottom-0 italic">
         <p>Our loudest month</p>
       </div>
-      <div className="absolute flex z-100 top-20 left-[80%] text-[15px] rotate-90 tracking-[3px] italic">
-        <p className="text-black">2026</p>{" "}
-        <p className="text-black/85"> WRAPPED</p>
+      <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
+        <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">
+          <span className="text-black">2026</span>
+          <span className="text-black/70"> WRAPPED</span>
+        </div>
       </div>
     </div>
   );

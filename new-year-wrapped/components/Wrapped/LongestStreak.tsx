@@ -5,7 +5,9 @@ const LongestStreak = () => {
         <p> Longest Streak </p>
       </div>
       <div className="absolute z-10 w-auto font-bold h-full p-4 text-[clamp(130px,18vw,150px)] flex flex-col justify-center bottom-15">
-        <p className="tracking-[5px] text-[#ebe7dd] drop-shadow-[0_0_3px_#344d74]">337</p>
+        <p className="tracking-[5px] text-[#ebe7dd] drop-shadow-[0_0_3px_#344d74]">
+          337
+        </p>
         <div className="absolute mt-50 flex items-center">
           <div className="w-10 h-10 border-4 border-[#ebe7dd] rounded-full"></div>
           <div className="w-10 h-10 -ml-4 border-4 border-[#ebe7dd] rounded-full"></div>
@@ -18,9 +20,11 @@ const LongestStreak = () => {
       <div className="absolute font-geist w-full h-auto z-10 p-4 text-[#ebe7dd] bottom-0 italic">
         <p>days in a row, January 10 to December 12. </p>
       </div>
-      <div className="absolute flex z-100 top-15 left-[80%] text-[15px] rotate-90 tracking-[3px] italic">
-        <p className="text-black">2026</p>{" "}
-        <p className="text-black/85"> WRAPPED</p>
+      <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
+        <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">
+          <span className="text-black">2026</span>
+          <span className="text-black/70"> WRAPPED</span>
+        </div>
       </div>
     </div>
   );
