@@ -4,6 +4,7 @@
   --font-geist: var(--font-sans);
   --font-archivo: var(--font-archivo);
   --font-anton: var(--font-anton);
+  --font-mono: var(--font-mono);
 }
 
 @keyframes fadeInUp {
@@ -18,4 +19,24 @@
 }
 .animate-fadeInUp {
   animation: fadeInUp 500ms ease-in both;
+}
+
+.receipt {
+  --tooth: 12px;
+
+  mask:
+    radial-gradient(
+        circle at var(--tooth) var(--tooth),
+        transparent var(--tooth),
+        black calc(var(--tooth) + 0.5px)
+      )
+      top / calc(var(--tooth) * 2) calc(var(--tooth) * 2) repeat-x,
+    radial-gradient(
+        circle at var(--tooth) 0,
+        transparent var(--tooth),
+        black calc(var(--tooth) + 0.5px)
+      )
+      bottom / calc(var(--tooth) * 2) calc(var(--tooth) * 2) repeat-x,
+    linear-gradient(black 0 0) center / 100% calc(100% - var(--tooth) * 2)
+      no-repeat;
 }

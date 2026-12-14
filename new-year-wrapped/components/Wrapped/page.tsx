@@ -1,5 +1,6 @@
 import ActiveDays from "./ActiveDays";
 import FavoriteHour from "./FavoriteHour";
+import FinalCard from "./FinalCard";
 import LongestConversation from "./LongestConversation";
 import LongestStreak from "./LongestStreak";
 import MonthlyActivity from "./MonthlyActivity";
@@ -32,6 +33,7 @@ const Wrapped = () => {
       <TopEmoji/>
       <ShortestAnswers/>
       <WhoAsksMore/>
+      <FinalCard/>
     </>
   );
 };
