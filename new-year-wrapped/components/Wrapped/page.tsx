@@ -6,14 +6,18 @@ import MonthlyActivity from "./MonthlyActivity";
 import MorningAndNight from "./MorningAndNight";
 import RepeatedWords from "./RepeatedWords";
 import ReplyMinute from "./ReplyMinute";
+import ShortestAnswers from "./ShortestAnswers";
+import SweetWords from "./SweetWords";
+import TopEmoji from "./TopEmoji";
 import TotalMessages from "./TotalMessages";
+import WhoAsksMore from "./WhoAsksMore";
 import WhoWroteMore from "./WhoWroteMore";
 import WordsWeWrote from "./WordsWeWrote";
 
 const Wrapped = () => {
   return (
     <>
-      {/* <ActiveDays />
+      <ActiveDays />
       <TotalMessages />
       <WhoWroteMore />
       <LongestStreak />
@@ -21,9 +25,13 @@ const Wrapped = () => {
       <FavoriteHour/>
       <LongestConversation/>
       <MorningAndNight/>
-      <RepeatedWords/> */}
+      <RepeatedWords/>
       <ReplyMinute/>
       <WordsWeWrote/>
+      <SweetWords/>
+      <TopEmoji/>
+      <ShortestAnswers/>
+      <WhoAsksMore/>
     </>
   );
 };
