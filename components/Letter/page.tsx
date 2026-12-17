@@ -39,7 +39,7 @@ const Letter = () => {
             backgroundPositionY: "20px",
           }}
         >
-          <div className="px-4 pt-[26px] pb-16 space-y-7 font-caveat font-bold text-[#1a1030] text-[28px] leading-7">
+          <div className="px-4 pt-6.5 pb-16 space-y-7 font-caveat font-bold text-[#1a1030] text-[28px] leading-7">
             {paragraphs?.map((paragraph, i) => (
               <p key={i}>{paragraph}</p>
             ))}

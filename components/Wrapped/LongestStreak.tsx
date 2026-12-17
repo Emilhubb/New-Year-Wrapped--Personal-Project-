@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const LongestStreak = () => {
   return (
     <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-xl bg-[#ff7024] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
@@ -5,9 +7,10 @@ const LongestStreak = () => {
         <p> Longest Streak </p>
       </div>
       <div className="absolute z-10 w-auto font-bold h-full p-4 text-[clamp(130px,18vw,150px)] flex flex-col justify-center bottom-15">
-        <p className="tracking-[5px] text-[#ebe7dd] drop-shadow-[0_0_3px_#344d74]">
-          337
-        </p>
+        <TextGenerateEffect
+          words="337"
+          className="font-anton text-[clamp(120px,18vw,170px)] tracking-[5px] text-[#ebe7dd] drop-shadow-[0_0_3px_#344d74]"
+        />
         <div className="absolute mt-50 flex items-center">
           <div className="w-10 h-10 border-4 border-[#ebe7dd] rounded-full"></div>
           <div className="w-10 h-10 -ml-4 border-4 border-[#ebe7dd] rounded-full"></div>

@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const stats = [
   {
     name: "Emil",
@@ -19,17 +21,21 @@ const ReplyMinute = () => {
         {stats.map((stat, index) => (
           <div key={index} className="flex flex-col gap-2">
             <p className="text-[clamp(28px,4vw,32px)]"> {stat.name} </p>
-            <p className="text-[clamp(68px,18vw,72px)] font-bold drop-shadow-[0_0_1px_black] tracking-[4px]">
-              {stat.value}
-            </p>
+            <TextGenerateEffect
+              words={stat.value}
+              className="text-[clamp(68px,18vw,72px)] font-bold drop-shadow-[0_0_1px_black] tracking-[4px] "
+            />
             <div className="w-full h-4 rounded-md bg-black/15 overflow-hidden">
-                <div className="h-full rounded-md bg-[#22291d]" style={{ width: stat.value }}></div>
+              <div
+                className="h-full rounded-md bg-[#22291d]"
+                style={{ width: stat.value }}
+              ></div>
             </div>
           </div>
         ))}
       </div>
       <div className="absolute font-archivo w-full  h-auto p-4 text-black bottom-0 italic">
-        <p className='w-3/4'>Leaving each other on delivered? Not our thing.</p>
+        <p className="w-3/4">Leaving each other on delivered? Not our thing.</p>
         <div className="absolute h-50 w-50 rounded-full -top-20 left-80 border-20 border-[#f1ff30]"></div>
       </div>
       <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">

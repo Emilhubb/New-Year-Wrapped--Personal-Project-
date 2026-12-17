@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const wordsStats = [
   {
     name: "tamam",
@@ -30,11 +32,14 @@ const ShortestAnswers = () => {
         {wordsStats.map((stat, index) => (
           <div key={index} className="flex flex-col gap-2">
             <div className="flex justify-between">
-              <p className="text-[clamp(32px,4vw,23px)]">{stat.name}</p>
-
-              <p className="text-[clamp(22px,18vw,32px)] drop-shadow-[0_0_2px_#37b4d4] tracking-[4px]">
-                {stat.value}
-              </p>
+              <TextGenerateEffect
+                words={stat.name}
+                className="font-anton  text-[clamp(32px,4vw,23px)] tracking-[4px] "
+              />
+              <TextGenerateEffect
+                words={stat.value.toString()}
+                className="font-anton  text-[clamp(22px,4vw,23px)] drop-shadow-[0_0_2px_#37b4d4] tracking-[4px] "
+              />
             </div>
 
             <div className="w-full h-3 rounded-md bg-black/20 overflow-hidden">

@@ -6,7 +6,7 @@ import {useState} from "react";
 import Letter from "@/components/Letter/page";
 export default function Home() {
 
-  const [stage, setStage] = useState<"intro" | "wrapped" | "letter">('intro')
+  const [stage, setStage] = useState<"intro" | "wrapped" | "letter">('wrapped')
 
   return (
     <div>

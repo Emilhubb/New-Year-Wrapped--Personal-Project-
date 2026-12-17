@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const wordsStats = [
   {
     name: "öp / muah",
@@ -36,11 +38,14 @@ const SweetWords = () => {
         {wordsStats.map((stat, index) => (
           <div key={index} className="flex flex-col gap-2">
             <div className="flex justify-between">
-              <p className="text-[clamp(22px,4vw,23px)]">{stat.name}</p>
-
-              <p className="text-[clamp(12px,18vw,22px)] drop-shadow-[0_0_5px_#F06B91] tracking-[4px]">
-                {stat.value}
-              </p>
+              <TextGenerateEffect
+                words={stat.name}
+                className="font-anton  text-[clamp(22px,4vw,23px)] drop-shadow-[0_0_5px_#F06B91] tracking-[4px] "
+              />
+              <TextGenerateEffect
+                words={stat.value.toString()}
+                className="font-anton  text-[clamp(12px,18vw,22px)] drop-shadow-[0_0_5px_#F06B91] tracking-[4px] "
+              />
             </div>
 
             <div className="w-full h-3 rounded-md bg-black/20 overflow-hidden">
@@ -56,9 +61,7 @@ const SweetWords = () => {
       </div>
 
       <div className="absolute font-archivo w-full h-auto p-4 text-[#F4B8C8] bottom-0 italic">
-        <p className="w-3/4">
-          Kisses came first ❤️. 
-        </p>
+        <p className="w-3/4">Kisses came first ❤️.</p>
       </div>
 
       <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">

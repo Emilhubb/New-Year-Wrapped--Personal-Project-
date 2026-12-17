@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const questionsStats = [
   { name: "Niyə?", balaskamm: 1233, emil: 1453 },
   { name: "Neynirsən?", balaskamm: 350, emil: 1401 },
@@ -34,7 +36,10 @@ const WhoAsksMore = () => {
           return (
             <div key={index} className="flex flex-col gap-2 ">
               <div className="flex justify-between items-center gap-2">
-                <p className="text-[clamp(17px,4vw,20px)]">{stat.name}</p>
+                <TextGenerateEffect
+                  words={stat.name}
+                  className="text-[clamp(17px,4vw,20px)]"
+                />
 
                 <div className="flex justify-end text-md font-archivo font-bold">
                   <span
@@ -44,7 +49,9 @@ const WhoAsksMore = () => {
                         : "text-[#ff69b4]/60"
                     }
                   >
-                    {stat.balaskamm.toLocaleString()}
+                    <TextGenerateEffect
+                      words={stat.balaskamm.toLocaleString()}
+                    />
                   </span>
                   <span className="px-2"> · </span>
                   <span
@@ -52,7 +59,9 @@ const WhoAsksMore = () => {
                       emilWins ? "text-[#117ba8]" : "text-[#38bdf8]/60"
                     }
                   >
-                    {stat.emil.toLocaleString()}
+                    <TextGenerateEffect
+                      words={stat.emil.toLocaleString()}
+                    />{" "}
                   </span>
                 </div>
               </div>

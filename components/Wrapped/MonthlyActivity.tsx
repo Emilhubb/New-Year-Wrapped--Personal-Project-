@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const months = [
   {
     name: "Jan",
@@ -81,9 +83,10 @@ const MonthlyActivity = () => {
         })}
       </div>
       <div className="absolute mt-12 z-10 w-auto  h-full p-4  flex flex-col justify-center">
-        <p className="tracking-[5px] text-[clamp(100px,18vw,120px)] font-bold drop-shadow-[0_0_3px_black]">
-          July
-        </p>
+        <TextGenerateEffect
+          words="July"
+          className="font-anton text-[clamp(100px,18vw,120px)] tracking-[5px] font-bold drop-shadow-[0_0_3px_black]"
+        />
         <p>41,889 messages</p>
       </div>
       <div className="absolute font-geist w-full h-auto p-6 text-black bottom-0 italic">

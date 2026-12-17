@@ -1,3 +1,5 @@
+import { TextGenerateEffect } from "../ui/text-generate-effect";
+
 const books = ["72%", "85%", "78%", "90%", "75%", "84%"];
 const WordsWeWrote = () => {
   return (
@@ -7,9 +9,10 @@ const WordsWeWrote = () => {
       </div>
       <div className="absolute w-full text-3xl z-12 mt-12 h-auto p-4 ">
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
-          <p className="tracking-[4px] text-black drop-shadow-[0_0_1px_black]">
-            842,220 Words
-          </p>
+          <TextGenerateEffect
+            words="842,220 Words"
+            className="font-anton text-[clamp(55px,18vw,75px)] tracking-[4px] text-black drop-shadow-[0_0_1px_black] "
+          />
         </div>
         <div className="flex flex-col  items-center mx-auto my-50 gap-1.5 w-56">
           {books.map((width, index) => (
