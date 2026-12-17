@@ -15,25 +15,25 @@ import WhoAsksMore from "./WhoAsksMore";
 import WhoWroteMore from "./WhoWroteMore";
 import WordsWeWrote from "./WordsWeWrote";
 
-const Wrapped = () => {
+const Wrapped = ({ onStart }: { onStart?: () => void }) => {
   return (
     <>
       <ActiveDays />
       <TotalMessages />
       <WhoWroteMore />
       <LongestStreak />
-      <MonthlyActivity/>
-      <FavoriteHour/>
-      <LongestConversation/>
-      <MorningAndNight/>
-      <RepeatedWords/>
-      <ReplyMinute/>
-      <WordsWeWrote/>
-      <SweetWords/>
-      <TopEmoji/>
-      <ShortestAnswers/>
-      <WhoAsksMore/>
-      <FinalCard/>
+      <MonthlyActivity />
+      <FavoriteHour />
+      <LongestConversation />
+      <MorningAndNight />
+      <RepeatedWords />
+      <ReplyMinute />
+      <WordsWeWrote />
+      <SweetWords />
+      <TopEmoji />
+      <ShortestAnswers />
+      <WhoAsksMore />
+      <FinalCard onStart={onStart} />
     </>
   );
 };

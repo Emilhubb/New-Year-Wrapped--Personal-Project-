@@ -27,9 +27,9 @@ const bars = Array.from({ length: 46 }, () => {
   return 1 + (seed % 4);
 });
 
-const FinalCard = () => {
+const FinalCard = ({ onStart }: { onStart?: () => void }) => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto p-4 px-6 my-[20vh] font-anton h-150 w-full max-w-100 rounded-xl bg-[#2209ff] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto p-4 px-6 my-[20vh] font-anton h-160 w-full max-w-100 rounded-xl bg-[#2209ff] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute h-30 w-30 rounded-full top-100 -left-15 bg-[#fffc2e]"></div>
       <div className="absolute h-100 w-100 rounded-full -top-50 left-50 bg-[#ff00f2]"></div>
 
@@ -47,7 +47,7 @@ const FinalCard = () => {
           </p>
         </div>
 
-        <div className="px-4 pb-7 font-mono text-xs text-[#1a1030]">
+        <div className="px-4 pb-7 font-mono text-sm text-[#1a1030]">
           <div className="my-2.5 border-t-[1.5px] border-dashed border-[#1a1030]/50" />
           {rows.map(([label, value]) => (
             <div key={label} className="mb-1.5 flex items-end">
@@ -62,10 +62,13 @@ const FinalCard = () => {
             <span>Total</span>
             <span>1 year with Emil</span>
           </div>
-          <div className="mt-3 border-[1.5px] border-dashed border-[#ff4fa3] px-2.5 py-2 text-center text-[#c21f73]">
-            <p>Coupon: 5 surprise boxes</p>
-            <p className="text-[11px]">valid Dec 28 to Jan 1</p>
-          </div>
+          <button
+            className="mt-3 animate-pulse [animation-duration:1s] cursor-pointer border-[1.5px] w-full  border-dashed border-[#ff4fa3] px-2.5 py-2 text-center text-[#c21f73]"
+            onClick={onStart}
+          >
+            <p>Coupon: 2027 Wishes for you </p>
+            <p className="text-[11px]">Available on Jan 1</p>
+          </button>
           <div className="my-2.5 flex h-7 justify-center overflow-hidden">
             {bars.map((w, i) => (
               <i

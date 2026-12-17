@@ -5,6 +5,7 @@
   --font-archivo: var(--font-archivo);
   --font-anton: var(--font-anton);
   --font-mono: var(--font-mono);
+  --font-caveat: var(--font-caveat);
 }
 
 @keyframes fadeInUp {
