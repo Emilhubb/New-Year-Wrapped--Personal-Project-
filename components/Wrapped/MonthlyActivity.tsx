@@ -55,7 +55,7 @@ const MonthlyActivity = () => {
   const maxValue = Math.max(...months.map((month) => month.value));
 
   return (
-    <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-tr-[80px] rounded-bl-[80px] bg-[#f1ff30] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15 p-2">
+    <div className="relative  overflow-hidden select-none mx-auto font-anton h-120 w-full max-w-100 rounded-tr-[80px] rounded-bl-[80px] bg-[#f1ff30] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15 p-2">
       <div className="absolute font-geist w-full text-xl z-12 h-auto p-2 text-black">
         <p> Messages by month </p>
       </div>

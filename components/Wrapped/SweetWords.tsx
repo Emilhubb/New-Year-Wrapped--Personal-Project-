@@ -29,7 +29,7 @@ const wordsStats = [
 const SweetWords = () => {
   const totalValue = wordsStats.reduce((sum, stats) => sum + stats.value, 0);
   return (
-    <div className="relative overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-tl-lg rounded-br-lg rounded-tr-4xl rounded-bl-4xl bg-[#701C36] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
+    <div className="relative overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-tl-lg rounded-br-lg rounded-tr-4xl rounded-bl-4xl bg-[#701C36] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
       <div className="absolute font-archivo w-full text-xl z-12 h-auto p-4 text-[#F4B8C8]">
         <p className="font-bold">Our sweet words</p>
       </div>
@@ -40,11 +40,11 @@ const SweetWords = () => {
             <div className="flex justify-between">
               <TextGenerateEffect
                 words={stat.name}
-                className="font-anton  text-[clamp(22px,4vw,23px)] drop-shadow-[0_0_5px_#F06B91] tracking-[4px] "
+                className="font-anton  text-[clamp(22px,4vw,23px)] drop-shadow-[0_0_1px_#F16C91] tracking-[4px] "
               />
               <TextGenerateEffect
                 words={stat.value.toString()}
-                className="font-anton  text-[clamp(12px,18vw,22px)] drop-shadow-[0_0_5px_#F06B91] tracking-[4px] "
+                className="font-anton  text-[clamp(12px,18vw,22px)] drop-shadow-[0_0_1px_#F06B91] tracking-[4px] "
               />
             </div>
 

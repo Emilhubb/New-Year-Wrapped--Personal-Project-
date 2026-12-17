@@ -25,7 +25,7 @@ const wordsStats = [
 const TopEmoji = () => {
   const totalValue = wordsStats.reduce((sum, stats) => sum + stats.value, 0);
   return (
-    <div className="relative overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-tl-lg rounded-br-lg rounded-tr-4xl rounded-bl-4xl bg-[#217575] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
+    <div className="relative overflow-hidden select-none mx-auto font-anton h-120 w-full max-w-100 rounded-tl-lg rounded-br-lg rounded-tr-4xl rounded-bl-4xl bg-[#217575] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
       <div className="absolute font-archivo w-full text-xl z-12 h-auto p-4 text-[#003741]">
         <p className="font-bold">Top Emojis</p>
       </div>

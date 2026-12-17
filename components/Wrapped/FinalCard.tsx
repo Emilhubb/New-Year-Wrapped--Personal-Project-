@@ -29,7 +29,7 @@ const bars = Array.from({ length: 46 }, () => {
 
 const FinalCard = ({ onStart }: { onStart?: () => void }) => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto p-4 px-6 my-[20vh] font-anton h-160 w-full max-w-100 rounded-xl bg-[#2209ff] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto p-4 px-6  font-anton h-160 w-full max-w-100 rounded-xl bg-[#2209ff] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute h-30 w-30 rounded-full top-100 -left-15 bg-[#fffc2e]"></div>
       <div className="absolute h-100 w-100 rounded-full -top-50 left-50 bg-[#ff00f2]"></div>
 

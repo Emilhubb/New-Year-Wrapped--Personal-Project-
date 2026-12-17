@@ -2,7 +2,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const MorningAndNight = () => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-[50px] bg-linear-to-b from-[#ffcf30] from-50% to-[#36107c] to-50% shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto font-anton h-120 w-full max-w-100 rounded-[50px] bg-linear-to-b from-[#ffcf30] from-50% to-[#36107c] to-50% shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute font-geist w-full text-xl z-12 h-auto p-4 text-black">
         <p className="font-bold"> Opens the morning </p>
       </div>
@@ -10,7 +10,7 @@ const MorningAndNight = () => {
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
             words="270"
-            className="font-anton text-[clamp(55px,18vw,75px)] text-black drop-shadow-[0_0_1px_black] font-bold "
+            className="font-anton text-[clamp(55px,18vw,75px)] text-black drop-shadow-[0_0_2px_#ff8c00] font-bold "
           />
         </div>
         <div className="absolute top-40 font-archivo w-full h-auto text-black italic text-[clamp(6px,18vw,15px)]">
@@ -25,7 +25,7 @@ const MorningAndNight = () => {
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
             words="217"
-            className="font-anton text-[clamp(55px,18vw,75px) drop-shadow-[0_0_1px_black] text-[#ddec0c] font-bold "
+            className="font-anton text-[clamp(55px,18vw,75px) drop-shadow-[0_0_2px_black] text-[#ddec0c] font-bold "
           />
         </div>
         <div className="absolute top-40 font-archivo w-full h-auto  text-[#ddec0c] italic text-[clamp(6px,18vw,15px)]">

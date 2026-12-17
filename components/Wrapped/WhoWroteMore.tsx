@@ -2,7 +2,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const WhoWroteMore = () => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-sm bg-linear-to-b from-pink-300/90 from-50% to-[#4c00ff] to-50% shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-sm bg-linear-to-b from-pink-300/90 from-50% to-[#4c00ff] to-50% shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute font-geist w-full text-xl z-12 h-auto p-4 text-[#170997]">
         <p className="font-bold"> Who Wrote More </p>
       </div>

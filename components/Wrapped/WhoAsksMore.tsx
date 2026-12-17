@@ -11,7 +11,7 @@ const questionsStats = [
 
 const WhoAsksMore = () => {
   return (
-    <div className="relative overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-2xl bg-[#e7eece] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
+    <div className="relative overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-2xl bg-[#e7eece] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
       <div className="absolute font-archivo w-full text-xl z-12 h-auto p-4 text-[#210044]">
         <p className="font-bold">Who asks more?</p>
         <div className="flex gap-4 mt-3 text-xs font-semibold">

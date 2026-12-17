@@ -3,7 +3,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 const books = ["72%", "85%", "78%", "90%", "75%", "84%"];
 const WordsWeWrote = () => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto my-[20vh] p-2 font-anton h-120 w-full max-w-100 rounded-tr-[50px] rounded-tl-[50px] bg-[#ffcf30] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-tr-[50px] rounded-tl-[50px] bg-[#ffcf30] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute font-geist w-full text-xl z-12 h-auto p-4 text-black">
         <p className="font-bold"> Words We Wrote </p>
       </div>

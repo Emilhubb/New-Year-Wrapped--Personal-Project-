@@ -23,7 +23,7 @@ const ShortestAnswers = () => {
   const totalValue = wordsStats.reduce((sum, stats) => sum + stats.value, 0);
 
   return (
-    <div className="relative overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-2xl bg-[#20003a] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
+    <div className="relative overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-2xl bg-[#20003a] shadow-2xl shadow-rose-950/30 ring-1 ring-white/15">
       <div className="absolute font-archivo w-full text-xl z-12 h-auto p-4 text-[#E9D5FF]">
         <p className="font-bold">Our shortest answers</p>
       </div>

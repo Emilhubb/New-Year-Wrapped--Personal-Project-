@@ -3,7 +3,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const RepeatedWords = () => {
   return (
-    <div className="relative overflow-hidden select-none mx-auto my-[20vh] flex h-120 max-w-100 flex-col items-center justify-between rounded-[50px] bg-[#2236FF]  py-4 text-center text-[#FFF1D6]">
+    <div className="relative overflow-hidden select-none mx-auto flex h-120 max-w-100 flex-col items-center justify-between rounded-[50px] bg-[#2236FF]  py-4 text-center text-[#FFF1D6]">
       <span className="text-[25px] font-medium">Words we keep saying</span>
 
       <TextGenerateEffect
@@ -14,7 +14,7 @@ const RepeatedWords = () => {
         1,651 times, from You
       </div>
 
-      <div className="mx-auto my-5 h-[3px] w-9 bg-[#FFF1D6]" />
+      <div className="mx-auto my-5 h-0.75 w-9 bg-[#FFF1D6]" />
 
       <TextGenerateEffect
         words="balam"

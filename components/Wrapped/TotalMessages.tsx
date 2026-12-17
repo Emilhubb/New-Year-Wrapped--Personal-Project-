@@ -2,7 +2,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const TotalMessages = () => {
   return (
-    <div className="relative  overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-[50px] bg-[#441b8f] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative  overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-[50px] bg-[#441b8f] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="absolute font-archivo w-full font-bold text-xl z-12 h-auto p-4 text-[#f1ff30]">
         <p> Total Messages </p>
       </div>

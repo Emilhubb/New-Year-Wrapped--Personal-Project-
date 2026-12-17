@@ -27,7 +27,7 @@ const Letter = () => {
 
   if (status === "ready") {
     return (
-      <div className="relative  overflow-hidden select-none mx-auto p-4 px-6 my-[20vh] font-anton h-140 w-full max-w-130 rounded-xl bg-[#ff00f2] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+      <div className="relative animate-fadeInUp  overflow-hidden select-none mx-auto p-4 px-6 my-[20vh] font-anton h-140 w-full max-w-130 rounded-xl bg-[#ff00f2] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
         <div className="absolute h-30 w-30 rounded-full top-100 -left-15 bg-[#fffc2e]"></div>
         <div className="absolute h-100 w-100 rounded-full -top-50 left-50 bg-[#2209ff]"></div>
 
@@ -39,7 +39,7 @@ const Letter = () => {
             backgroundPositionY: "20px",
           }}
         >
-          <div className="px-4 pt-6.5 pb-16 space-y-7 font-caveat font-bold text-[#1a1030] text-[28px] leading-7">
+          <div className="px-4 pt-6.5 pb-16 space-y-7 font-caveat font-bold text-[#2b1a50] text-[28px] leading-7">
             {paragraphs?.map((paragraph, i) => (
               <p key={i}>{paragraph}</p>
             ))}

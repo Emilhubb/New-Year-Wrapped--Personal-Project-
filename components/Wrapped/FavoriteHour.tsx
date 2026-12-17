@@ -2,7 +2,7 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const FavoriteHour = () => {
   return (
-    <div className="relative flex flex-col items-center overflow-hidden select-none mx-auto my-[20vh] font-anton h-120 w-full max-w-100 rounded-tr-[120px] rounded-tl-[120px] bg-[#441b8f] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative flex flex-col items-center overflow-hidden select-none mx-auto  font-anton h-120 w-full max-w-100 rounded-tr-[120px] rounded-tl-[120px] bg-[#441b8f] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
       <div className="relative h-12 w-12 mt-2 rounded-full bg-[#f1ff30]">
         <div className="absolute -right-2 -top-1 h-10 w-10 rounded-full bg-[#441b8f]"></div>
       </div>
