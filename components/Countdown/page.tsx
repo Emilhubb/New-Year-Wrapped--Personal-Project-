@@ -63,14 +63,14 @@ const CountdownCard = ({
         ];
 
   return (
-    <div className="relative mx-auto my-[20vh] flex h-150 w-full max-w-100 select-none flex-col justify-between overflow-hidden rounded-t-xl rounded-b-[48px] bg-[#0b0b0b] p-6 text-[#e8ff3a] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15">
+    <div className="relative mx-auto my-8 flex h-[min(37.5rem,78svh)] min-h-105 w-[calc(100%-2rem)] max-w-100 select-none flex-col justify-between overflow-hidden rounded-t-xl rounded-b-[48px] bg-[#0b0b0b] p-5 text-[#e8ff3a] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15 sm:my-[10vh] sm:p-6">
       <p className="font-archivo text-sm font-bold">One more thing</p>
 
       <div className="text-center flex flex-col">
         <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#e8ff3a] text-[#0b0b0b]">
           <LockIcon />
         </div>
-        <p className="font-bold text-4xl">2027 Wishes</p>
+        <p className="font-bold text-3xl sm:text-4xl">2027 Wishes</p>
         <div className="flex gap-2 my-5">
           {parts.map((p, i) => (
             <div

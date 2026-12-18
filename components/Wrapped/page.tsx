@@ -46,8 +46,8 @@ const Wrapped = ({ onStart }: { onStart?: () => void }) => {
   };
   const lastIndex = slides.length - 1;
   return (
-    <main className="mx-auto animate-fadeInUp flex min-h-screen w-full flex-col items-center justify-center px-4 pt-6">
-      <div className="w-full max-w-100 flex flex-col gap-7 ">
+    <main className="mx-auto flex min-h-svh w-full animate-fadeInUp flex-col items-center justify-center px-3 py-5 sm:px-4 sm:py-6">
+      <div className="flex w-full max-w-100 flex-col gap-4 sm:gap-7">
         <div className="mb-3 flex gap-1">
           {slides.map((_, i) => (
             <span
@@ -73,7 +73,7 @@ const Wrapped = ({ onStart }: { onStart?: () => void }) => {
           </motion.div>
         </AnimatePresence>
 
-        <div className="mt-5 flex items-center justify-center gap-4 text-[#fff1d6]">
+        <div className="mt-2 flex items-center justify-center gap-4 text-[#fff1d6] sm:mt-5">
           <button
             onClick={() => {
               setDir(-1);

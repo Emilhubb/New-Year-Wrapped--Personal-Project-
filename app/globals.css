@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: clip;
+}
+
 @theme inline {
   --font-geist: var(--font-sans);
   --font-archivo: var(--font-archivo);

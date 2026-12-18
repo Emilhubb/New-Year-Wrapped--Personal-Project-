@@ -13,16 +13,16 @@ const IntroComponent = ({ onStart }: { onStart?: () => void }) => {
     { text: "2026?", className: "text-amber-400" },
   ];
   return (
-    <div className="flex select-none min-h-screen flex-col items-center justify-center overflow-hidden px-6 text-center animate-fadeInUp">
+    <div className="flex min-h-svh select-none flex-col items-center justify-center overflow-hidden px-4 py-10 text-center animate-fadeInUp sm:px-6">
       {" "}
-      <p className="mb-6 text-xs uppercase tracking-[0.5em] text-amber-200/80">
+      <p className="mb-6 text-[10px] uppercase tracking-[0.35em] text-amber-200/80 sm:text-xs sm:tracking-[0.5em]">
         Our story
       </p>
-      <h1 className="bg-linear-to-r from-amber-400 to-amber-100 bg-clip-text pr-4 text-[clamp(56px,11vw,140px)] font-extrabold italic leading-none tracking-tighter text-transparent drop-shadow-[0_0_40px_rgba(251,191,36,0.25)]">
+      <h1 className="bg-linear-to-r w-full from-amber-400 to-amber-100 bg-clip-text text-[clamp(2.5rem,11vw,8.75rem)] font-extrabold italic leading-none tracking-tighter text-transparent drop-shadow-[0_0_40px_rgba(251,191,36,0.25)]">
         2026 WRAPPED
       </h1>
-      <div className="my-20 h-px w-28 bg-linear-to-r from-transparent via-amber-300 to-transparent" />
-      <p className="max-w-2xl text-lg font-light leading-relaxed text-white/75 md:text-2xl">
+      <div className="my-12 h-px w-28 bg-linear-to-r from-transparent via-amber-300 to-transparent sm:my-20" />
+      <p className="max-w-2xl text-base font-light leading-relaxed text-white/75 sm:text-lg md:text-2xl">
         We began this year together, and we’re ending it together.
       </p>
       <TypewriterEffectSmooth
