@@ -63,7 +63,7 @@ const CountdownCard = ({
         ];
 
   return (
-    <div className="relative mx-auto my-8 flex h-[min(37.5rem,78svh)] min-h-105 w-[calc(100%-2rem)] max-w-100 select-none flex-col justify-between overflow-hidden rounded-t-xl rounded-b-[48px] bg-[#0b0b0b] p-5 text-[#e8ff3a] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15 sm:my-[10vh] sm:p-6">
+    <div className="relative animate-fadeInUp mx-auto my-8 flex h-[min(37.5rem,78svh)] min-h-105 w-[calc(100%-2rem)] max-w-100 select-none flex-col justify-between overflow-hidden rounded-t-xl rounded-b-[48px] bg-[#0b0b0b] p-5 text-[#e8ff3a] shadow-2xl shadow-cyan-400/20 ring-1 ring-white/15 sm:my-[10vh] sm:p-6">
       <p className="font-archivo text-sm font-bold">One more thing</p>
 
       <div className="text-center flex flex-col">
