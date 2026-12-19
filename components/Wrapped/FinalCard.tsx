@@ -41,7 +41,9 @@ const FinalCard = ({ onStart }: { onStart?: () => void }) => {
           <p className="text-[clamp(12px,18vw,13px)] font-mono">
             Balaskam & Emil{" "}
           </p>
-          <p className="text-[clamp(50px,18vw,55px)]">2026 WRAPPED</p>
+          <p className="text-[clamp(50px,18vw,55px)] max-sm:text-[45px]">
+            2026 WRAPPED
+          </p>
           <p className="text-[clamp(12px,18vw,13px)] font-mono">
             Stats from Jan 1 to Dec 12
           </p>
