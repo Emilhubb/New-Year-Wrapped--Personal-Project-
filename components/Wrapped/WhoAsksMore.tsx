@@ -1,11 +1,11 @@
 import { TextGenerateEffect } from "../ui/text-generate-effect";
 
 const questionsStats = [
-  { name: "Niyə?", balaskamm: 1233, emil: 1453 },
-  { name: "Neynirsən?", balaskamm: 350, emil: 1401 },
-  { name: "Noldu? / Nolub?", balaskamm: 308, emil: 548 },
-  { name: "Hardasan?", balaskamm: 138, emil: 441 },
-  { name: "Kimlə danışırsan?", balaskamm: 67, emil: 128 },
+  { name: "Niyə?", balaskamm: 1266, emil: 1508 },
+  { name: "Neynirsən?", balaskamm: 372, emil: 1476 },
+  { name: "Noldu? / Nolub?", balaskamm: 331, emil: 577 },
+  { name: "Hardasan?", balaskamm: 144, emil: 479 },
+  { name: "Kimlə danışırsan?", balaskamm: 69, emil: 131 },
   { name: "Yuxun var?", balaskamm: 1, emil: 43 },
 ];
 

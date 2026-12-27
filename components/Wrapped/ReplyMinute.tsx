@@ -7,7 +7,7 @@ const stats = [
   },
   {
     name: "You",
-    value: "89.3%",
+    value: "89.2%",
   },
 ];
 

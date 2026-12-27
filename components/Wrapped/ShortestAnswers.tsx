@@ -3,19 +3,19 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 const wordsStats = [
   {
     name: "tamam",
-    value: 1587,
+    value: 1649,
   },
   {
     name: "həə",
-    value: 1473,
+    value: 1586,
   },
   {
     name: ".",
-    value: 1195,
+    value: 1238,
   },
   {
     name: "hee",
-    value: 1151,
+    value: 1163,
   },
 ];
 

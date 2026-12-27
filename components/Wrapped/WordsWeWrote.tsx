@@ -10,7 +10,7 @@ const WordsWeWrote = () => {
       <div className="absolute w-full text-3xl z-12 mt-12 h-auto p-4 ">
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
-            words="842,220 Words"
+            words="881,978 Words"
             className="font-anton text-[clamp(55px,18vw,75px)] tracking-[4px] text-black drop-shadow-[0_0_1px_black] "
           />
         </div>
@@ -27,7 +27,7 @@ const WordsWeWrote = () => {
         </div>
       </div>
       <div className="absolute font-archivo bottom-0 p-5 w-full h-auto text-black italic text-[clamp(6px,18vw,15px)]">
-        <p>9 novels' worth or 2,800 pages of a romance novel</p>
+        <p>10 novels' worth or 2,900 pages of a romance novel</p>
       </div>
       <div className="absolute inset-0 z-10 pointer-events-none flex items-center justify-center overflow-hidden">
         <div className="flex -rotate-45 whitespace-nowrap tracking-[5px] italic font-bold text-[105px] opacity-5">

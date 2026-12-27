@@ -9,7 +9,7 @@ const MorningAndNight = () => {
       <div className="absolute w-full text-3xl z-12 mt-12 h-auto p-4 ">
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
-            words="270"
+            words="284"
             className="font-anton text-[clamp(55px,18vw,75px)] text-black drop-shadow-[0_0_2px_#ff8c00] font-bold "
           />
         </div>
@@ -24,7 +24,7 @@ const MorningAndNight = () => {
         </div>
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
-            words="217"
+            words="226"
             className="font-anton text-[clamp(55px,18vw,75px) drop-shadow-[0_0_2px_black] text-[#ddec0c] font-bold "
           />
         </div>

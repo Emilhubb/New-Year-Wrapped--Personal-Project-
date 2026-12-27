@@ -47,7 +47,7 @@ const months = [
   },
   {
     name: "Dec",
-    value: 6285,
+    value: 17608,
   },
 ];
 

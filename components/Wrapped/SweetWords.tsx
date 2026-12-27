@@ -3,27 +3,27 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 const wordsStats = [
   {
     name: "öp / muah",
-    value: 2338,
+    value: 2400,
   },
   {
     name: "həyatım",
-    value: 1626,
+    value: 1718,
   },
   {
     name: "canım",
-    value: 1521,
+    value: 1591,
   },
   {
     name: "balam",
-    value: 1498,
+    value: 1561,
   },
   {
     name: "aşkım",
-    value: 890,
+    value: 975,
   },
   {
     name: "ömrüm",
-    value: 600,
+    value: 621,
   },
 ];
 const SweetWords = () => {

@@ -11,14 +11,14 @@ const zigzag = (n = 22, d = 9) => {
 };
 
 const rows = [
-  ["Days talked", "340 / 346"],
-  ["Messages", "293,595"],
-  ["Words", "842,220"],
-  ["Longest streak", "337 days"],
-  ["Laughs", "21,078"],
-  ["Kisses", "2,338"],
-  ["Marriage talks", "427"],
-  ['"I love you"', "251"],
+  ["Days talked", "355 / 361"],
+  ["Messages", "304,918"],
+  ["Words", "881,978"],
+  ["Longest streak", "352 days"],
+  ["Laughs", "22,057"],
+  ["Kisses", "2,400"],
+  ["Marriage talks", "433"],
+  ['"I love you"', "267"],
   ["Sleep", "not included"],
 ];
 let seed = 7;
@@ -45,7 +45,7 @@ const FinalCard = ({ onStart }: { onStart?: () => void }) => {
             2026 WRAPPED
           </p>
           <p className="text-[clamp(12px,18vw,13px)] font-mono">
-            Stats from Jan 1 to Dec 12
+            Stats from Jan 1 to Dec 27
           </p>
         </div>
 

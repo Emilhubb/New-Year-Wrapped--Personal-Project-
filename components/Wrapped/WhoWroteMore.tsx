@@ -10,7 +10,7 @@ const WhoWroteMore = () => {
         <p className="font-bold font-archivo text-[#170997]"> You </p>
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
-            words="158,058"
+            words="164,028"
             className="font-anton text-[clamp(55px,18vw,75px)] tracking-[4px] text-[#42057c] drop-shadow-[0_0_1px_#42057c]"
           />
         </div>
@@ -22,7 +22,7 @@ const WhoWroteMore = () => {
         <p className="font-bold font-archivo  text-pink-300"> Emil </p>
         <div className="absolute z-10 w-auto font-bold h-full text-[clamp(55px,18vw,75px)]">
           <TextGenerateEffect
-            words="135,537"
+            words="140,890"
             className="font-anton text-[clamp(55px,18vw,75px)] tracking-[4px] text-pink-300 drop-shadow-[0_0_1px_#c6d401]"
           />
         </div>

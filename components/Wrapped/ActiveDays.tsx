@@ -8,7 +8,7 @@ const ActiveDays = () => {
       </div>
       <div className="absolute z-10 w-full font-bold h-full p-4 text-[clamp(120px,18vw,140px)] flex flex-col justify-center">
         <TextGenerateEffect
-          words="340"
+          words="355"
           className="font-anton text-[clamp(150px,18vw,170px)] text-black tracking-[5px] drop-shadow-[0_0_1px_#FFFFFF]"
         />
         <div className="absolute bottom-[20vh] left-[10vw] -z-1 rounded-full w-70 h-70 bg-pink-300/90"></div>

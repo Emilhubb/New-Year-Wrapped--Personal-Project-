@@ -8,11 +8,11 @@ const TotalMessages = () => {
       </div>
       <div className="absolute z-10 w-auto font-bold leading-none h-full p-4 gap-0 text-[clamp(120px,18vw,140px)] text-[#f1ff30] flex flex-col justify-center">
         <TextGenerateEffect
-          words="293"
+          words="304"
           className="font-anton text-[clamp(120px,18vw,170px)] text-yellow-500 tracking-[5px] drop-shadow-[0_0_1px_#f1ff30]"
         />
         <TextGenerateEffect
-          words="595"
+          words="918"
           className="font-anton text-[clamp(120px,18vw,170px)] text-black tracking-[5px] drop-shadow-[0_0_1px_black]"
         />
         <div className="absolute h-5 w-5 rounded-full left-80 top-15 bg-[#f1ff30]"></div>

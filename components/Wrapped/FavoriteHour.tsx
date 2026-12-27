@@ -14,7 +14,7 @@ const FavoriteHour = () => {
           words="00:00"
           className="font-anton text-[clamp(100px,18vw,120px)] tracking-[5px] text-[#f1ff30] font-bold drop-shadow-[0_0_3px_black]"
         />
-        <p className="text-[#f1ff30] tracking-[2px]">24,443 messages</p>
+        <p className="text-[#f1ff30] tracking-[2px]">25,442 messages</p>
       </div>
       <div className="absolute font-geist w-full h-auto z-10 p-4 text-[#f1ff30] bottom-0 italic">
         <p>1 in 5 messages came between midnight and 5 am.</p>

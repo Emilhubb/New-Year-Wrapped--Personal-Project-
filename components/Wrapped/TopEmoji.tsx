@@ -3,23 +3,23 @@ import { TextGenerateEffect } from "../ui/text-generate-effect";
 const wordsStats = [
   {
     name: "🤣",
-    value: 12063,
+    value: 12620,
   },
   {
     name: "😂",
-    value: 9015,
+    value: 9437,
   },
   {
     name: "❤️",
-    value: 1481,
+    value: 1637,
   },
   {
     name: "😘",
-    value: 1027,
+    value: 1230,
   },
   {
     name: "😔",
-    value: 658,
+    value: 665,
   },
 ];
 const TopEmoji = () => {
@@ -57,7 +57,7 @@ const TopEmoji = () => {
       </div>
 
       <div className="absolute font-archivo w-full h-auto p-4 text-[#003741] bottom-0 italic">
-        <p className="w-3/4">27,349 emoji in total.</p>
+        <p className="w-3/4">28,830 emoji in total.</p>
       </div>
 
       <div className="absolute inset-0 z-1 pointer-events-none flex items-center justify-center overflow-hidden">
